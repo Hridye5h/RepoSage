@@ -10,7 +10,9 @@ exact files and lines** it used. A built-in **evaluation harness** measures answ
 quality (faithfulness, context precision/recall) so every design choice is backed by
 numbers — not vibes.
 
-> Status: **Phase 1 complete** — ingestion + AST chunking + hybrid indexing. See the roadmap.
+> Status: **Phases 1-4 complete** — ingestion, AST-aware chunking, hybrid retrieval with RRF,
+> grounded answers with file-and-line citations, the evaluation harness, and the selective
+> agentic loop (`ask --agentic`). Phase 5 (FastAPI + web UI) is next. See the roadmap.
 
 ## Why it's built the way it is
 
